@@ -17,4 +17,4 @@
 - 事实可核验
 - 人工终审
 
-产品入口：https://aiwenbiao.cn
+产品入口：https://aiwenbiao.cn （默认对话模式；电脑可切高级模式看六步）
