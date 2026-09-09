@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <strong>文标在线版：<a href="https://aiwenbiao.cn">aiwenbiao.cn</a></strong>
+</p>
+
+<p align="center">
   <a href="#招标文件拆评分点完整工作流">完整工作流</a> ·
   <a href="#可复制-prompt-套件">可复制 Prompt</a> ·
   <a href="#示例输入与示例输出">示例</a> ·
@@ -208,7 +212,7 @@ wenbiao/
 
 [MIT](LICENSE)
 
-- 官网：https://aiwenbiao.cn
+- 文标在线版：https://aiwenbiao.cn
 - GitHub：https://github.com/hanbon-labs/wenbiao
 - 拆评分点方法：https://aiwenbiao.cn/guides/split-score-points
 - 技术标怎么写：https://aiwenbiao.cn/guides/how-to-write-tech-bid
