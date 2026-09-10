@@ -83,7 +83,7 @@
 
 ## 招投标分类数据集
 
-可下载的分类台账（JSON/CSV）在 [data/](data/README.md)。
+独立仓：[hanbon-labs/wenbiao-tender-data](https://github.com/hanbon-labs/wenbiao-tender-data)
 
 规范站：[https://aiwenbiao.cn/data](https://aiwenbiao.cn/data)
 
