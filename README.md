@@ -80,16 +80,6 @@
 - [技术标怎么写](https://aiwenbiao.cn/guides/how-to-write-tech-bid)
 - [半天写出技术标首稿](https://aiwenbiao.cn/guides/half-day-first-draft)
 
-
-## 招投标分类数据集
-
-独立仓：[hanbon-labs/wenbiao-tender-data](https://github.com/hanbon-labs/wenbiao-tender-data)
-
-规范站：[https://aiwenbiao.cn/data](https://aiwenbiao.cn/data)
-
-这不是评标委员会、不是统计局、不是中标率排行。没有公开 URL 就没有这一行。法条版权仍属发布方。
-
-
 ---
 
 ## 10 分钟快速开始（复制即用）
